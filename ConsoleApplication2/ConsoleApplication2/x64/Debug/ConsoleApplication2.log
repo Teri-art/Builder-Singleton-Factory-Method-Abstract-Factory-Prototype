@@ -1,0 +1,4 @@
+﻿  ConsoleApplication2.cpp
+  sql_query_builder.cpp
+  Создание кода...
+LINK : fatal error LNK1104: не удается открыть файл "msvcprtd.lib"
